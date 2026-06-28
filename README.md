@@ -564,5 +564,3 @@ The baseline hand-built feature system is still important because it implements
 the assignment pipeline directly: thresholding, morphology, connected
 components, region moments, oriented boxes, training, and scaled Euclidean
 classification.
-#   P r o j e c t - 3 - R e a l - t i m e - 2 - D - O b j e c t - R e c o g n i t i o n  
- 
