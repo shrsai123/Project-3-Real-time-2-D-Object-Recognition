@@ -1,0 +1,6 @@
+true\pred,coin,key,nail_clipper,nasa_item,spoon,unmatched
+coin,1,0,0,0,0,2
+key,1,1,0,1,0,0
+nail_clipper,1,0,1,1,0,0
+nasa_item,0,0,2,1,0,0
+spoon,0,0,0,0,3,0

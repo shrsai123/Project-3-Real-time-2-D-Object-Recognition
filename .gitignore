@@ -1,0 +1,7 @@
+*.exe
+NUL
+__pycache__/
+__MACOSX/
+smoke_training/
+smoke_output/
+smoke_model.csv
